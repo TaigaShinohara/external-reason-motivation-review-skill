@@ -1,12 +1,12 @@
 ---
-name: external-reason-motivation-review
+name: external-reason-motivation-review-skill
 description: アプリの継続利用の仕組みを「外の理由」の観点で審査する。ユーザーが再びアプリを開く理由が、暦・天気・他人の予定・身体のリズム・お金の暦などアプリの外から来ているか、ストリークや煽り通知などアプリ内で作られているかを棚卸しし、罪悪感設計・煽り・理由の単一依存・復帰導線の欠如を指摘して、外の理由への乗り換え案を出す。「持続性レビューして」「なぜ続かないか見て」「外の理由で審査して」「この機能は続ける理由になる？」「リテンションを思想で点検して」といった依頼で使う。画面の見た目・情報量・導線の審査、機能の要否の判断には使わない。
 license: MIT
 metadata:
   version: "1.1.0"
 ---
 
-# external-reason-motivation-review — 「外の理由」でアプリを開く動機の維持を審査する
+# external-reason-motivation-review-skill — 「外の理由」でアプリを開く動機の維持を審査する
 
 ## 芯
 
