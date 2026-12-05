@@ -33,13 +33,13 @@
 
 ## スキル構成
 
-`skills/external-reason-motivation-review/`
+`skills/external-reason-motivation-review-skill/`
 
 - `SKILL.md` — 本体（思想6か条、効く理由の3性質、強さの物差し、供給源カタログ17類型、審査手順 Step 0〜5、判定基準と重要度の定義、出力例、禁止事項）
 
 ## インストール
 
-このリポジトリを取得し、`skills/external-reason-motivation-review/` フォルダをスキルディレクトリへコピーしてください。
+このリポジトリを取得し、`skills/external-reason-motivation-review-skill/` フォルダをスキルディレクトリへコピーしてください。
 
 - skills-updater を使う場合：`update-skills.sh` の対象に含まれています（1行で導入・更新できます）。
 - `SKILL.md` 冒頭の frontmatter（name / description）が登録情報になります。
@@ -48,7 +48,7 @@
 
 対象アプリを指定して依頼します。
 
-> `external-reason-motivation-review` を使って、このアプリを持続性レビューして。なぜユーザーが続かないのか、外の理由の観点で厳しく見て。
+> `external-reason-motivation-review-skill` を使って、このアプリを持続性レビューして。なぜユーザーが続かないのか、外の理由の観点で厳しく見て。
 
 > この新機能、ユーザーがアプリを開き続ける理由になる？
 
@@ -56,7 +56,7 @@
 
 - 現在の版は 1.1.0 です（変更点は CHANGELOG を参照）。
 - 実アプリでの審査実走はまだ少なく、判定の閾値（連続2か月の空白、2類型以上）は初期値です。実走の結果で見直します。
-- v1.1.0 でスキル名・ディレクトリ名を `external_reason_motivation_review` から `external-reason-motivation-review` に変更しました。旧名で導入済みの場合は入れ替えてください。
+- v1.1.0 でスキル名・ディレクトリ名を `external_reason_motivation_review` から `external-reason-motivation-review-skill` に変更しました。旧名で導入済みの場合は入れ替えてください。
 
 ## ライセンス
 
